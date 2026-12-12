@@ -27,12 +27,14 @@ Node and SQLite for everything around it.
 - a small Python CLI on the side that reads a trades CSV and prints
   per-minute and cumulative delta
 
-Easiest way to reach me is right here on GitHub.
+Easiest way to reach me is by mail: [jack@11charts.xyz](mailto:jack@11charts.xyz).
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/jackdev9990?style=flat&color=blue&label=FOLLOW" alt="GitHub followers">
   &nbsp;
   <img src="https://komarev.com/ghpvc/?username=jackdev9990&style=flat&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views">
+  &nbsp;
+  <a href="mailto:jack@11charts.xyz"><img src="https://img.shields.io/badge/EMAIL-jack@11charts.xyz-blue?style=flat" alt="Email"></a>
   &nbsp;
   <a href="https://11charts.xyz"><img src="https://img.shields.io/badge/VIEW_WEBSITE-11charts.xyz-red?style=flat" alt="Website"></a>
 </p>

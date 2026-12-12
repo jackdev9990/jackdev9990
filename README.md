@@ -1,34 +1,41 @@
-# Software Engineer — trading and charting systems
+# Hi, I'm Jack
 
-I've been writing software for over ten years. Most of it trading and
-charting: market-data pipelines, desktop charting tools — the kind of
-software that has to be right, because someone is watching it tick by tick.
+I'm a software engineer based in Switzerland. For the past ten years or
+so I've been writing software around trading — market data pipelines,
+desktop charting tools, the plumbing that has to stay up while the
+market is open.
 
-Right now I'm building **[11Charts](https://11charts.xyz)** — a free order
-flow terminal for crypto. Footprint charts, delta clusters, CVD, TPO
-profiles, big trades, liquidations, DOM and tick replay, streaming from
-Bybit, Hyperliquid, Binance and Coinbase. Every tick archived on the
-trader's own disk. No subscription, no data fee.
+These days most of my time goes into a project of my own: 11Charts, an
+order flow terminal for crypto. Footprint charts, CVD, DOM, tick replay
+— the things I wanted on my own screen and never quite found anywhere
+else. It runs locally and streams from Bybit, Hyperliquid, Binance and
+Coinbase.
 
-Same work I've done for years. Except this one is mine.
+Most of it is desktop Java (Swing, and JCEF when the UI needs a browser
+inside it) and plain JavaScript on the charting side, drawn on Skia.
+Node and SQLite for everything around it.
 
-**Stack:** Java (Swing + JCEF) · JavaScript/Skia chart engine · Node.js +
-SQLite · plain HTML/CSS/JS
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,nodejs,py,git&theme=dark" alt="tech stack">
+</p>
 
-**Currently:** DOM view polish, and the CME futures leg (Rithmic).
+### What I'm working on
 
-Contact: [11charts.xyz](https://11charts.xyz) ·
-[support@11charts.xyz](mailto:support@11charts.xyz) ·
-[@11chart](https://x.com/11chart)
+- polishing the DOM view — depth ladders are never really "done"
+- wiring up a CME futures leg through Rithmic, which turns out to be a
+  very different world from crypto websockets
+- a small Python CLI on the side that reads a trades CSV and prints
+  per-minute and cumulative delta
 
-![Follow](https://img.shields.io/github/followers/jackdev9990?style=flat&color=blue&label=FOLLOW)
-![Profile views](https://komarev.com/ghpvc/?username=jackdev9990&style=flat&color=blueviolet&label=PROFILE+VIEWS)
-[![VIEW WEBSITE](https://img.shields.io/badge/VIEW_WEBSITE-11charts.xyz-red?style=flat)](https://11charts.xyz)
+Easiest way to reach me is right here on GitHub.
 
-## Featured
-
-- **[11Charts](https://github.com/11charts/11charts-app)** — free order flow terminal for crypto. [Download](https://11charts.xyz/download)
-- **[tape-cli](https://github.com/jackdev9990/tape-cli)** — command-line tape reader: per-minute delta and cumulative delta from a trades CSV. Python, zero dependencies.
+<p align="center">
+  <img src="https://img.shields.io/github/followers/jackdev9990?style=flat&color=blue&label=FOLLOW" alt="GitHub followers">
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=jackdev9990&style=flat&color=blueviolet&label=PROFILE+VIEWS" alt="Profile views">
+  &nbsp;
+  <a href="https://11charts.xyz"><img src="https://img.shields.io/badge/VIEW_WEBSITE-11charts.xyz-red?style=flat" alt="Website"></a>
+</p>
 
 ## ⚡ GitHub Stats
 

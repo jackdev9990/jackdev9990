@@ -1,33 +1,31 @@
 # Hi, I'm Jack
 
-I'm a software engineer based in Switzerland. For the past ten years or
-so I've been writing software around trading — market data pipelines,
-desktop charting tools, the plumbing that has to stay up while the
-market is open.
+I'm a software engineer in Switzerland. For about ten years I've written
+trading software, mostly market data pipelines and desktop charting tools.
 
-These days most of my time goes into a project of my own: 11Charts, an
-order flow terminal for crypto. Footprint charts, CVD, DOM, tick replay
-— the things I wanted on my own screen and never quite found anywhere
-else. It runs locally and streams from Bybit, Hyperliquid, Binance and
-Coinbase.
+Most of my time goes into [11Charts](https://11charts.xyz), an order flow
+terminal for crypto: footprint charts, CVD, DOM and tick replay. I build it
+with a team. It runs locally and streams from Bybit, Hyperliquid, Binance
+and Coinbase. The app is desktop Java (Swing, and JCEF for the parts that
+need a browser) with plain JavaScript for the charting, and Node and
+SQLite around it.
 
-Most of it is desktop Java (Swing, and JCEF when the UI needs a browser
-inside it) and plain JavaScript on the charting side, drawn on Skia.
-Node and SQLite for everything around it.
+The only thing I have open-sourced is
+[marketmakerengine-v3.5](https://github.com/jackdev9990/marketmakerengine-v3.5),
+a market making engine in Rust: quoting, pre-trade risk and execution.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,nodejs,py,git&theme=dark" alt="tech stack">
+  <img src="https://skillicons.dev/icons?i=java,js,rust,html,css,nodejs,py,git&theme=dark" alt="tech stack">
 </p>
 
 ### What I'm working on
 
-- polishing the DOM view — depth ladders are never really "done"
-- wiring up a CME futures leg through Rithmic, which turns out to be a
-  very different world from crypto websockets
-- a small Python CLI on the side that reads a trades CSV and prints
-  per-minute and cumulative delta
+- polishing the DOM view
+- wiring up a CME futures leg through Rithmic
+- a small Python CLI that reads a trades CSV and prints per-minute and
+  cumulative delta
 
-Easiest way to reach me is by mail: [jack@11charts.xyz](mailto:jack@11charts.xyz).
+Mail me at [jack@11charts.xyz](mailto:jack@11charts.xyz).
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/jackdev9990?style=flat&color=blue&label=FOLLOW" alt="GitHub followers">
